@@ -1,0 +1,109 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #fdf5f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #d8c3b3;
+    padding: 30px;
+    text-align: center;
+}
+
+nav {
+    background-color: #eaddd3;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    margin: 0;
+}
+
+nav ul li { margin: 0 15px; }
+
+nav ul li a {
+    text-decoration: none;
+    color: #4a3b31;
+    font-weight: bold;
+    padding: 8px 15px;
+}
+
+nav ul li a:hover {
+    background-color: #4a3b31;
+    color: white;
+    border-radius: 5px;
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e0d6cd;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.img-placeholder img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* تنسيق الجدول */
+.course-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+.course-table th, .course-table td {
+    border: 1px solid #d8c3b3;
+    padding: 12px;
+    text-align: center;
+}
+
+.course-table th { background-color: #eaddd3; }
+
+/* تنسيق الفورم */
+.course-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.course-form input, .course-form textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.btn-submit {
+    background-color: #4a3b31;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #eaddd3;
+    font-weight: bold;
+}
